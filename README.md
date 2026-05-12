@@ -2,7 +2,7 @@
 
 Small ESP32/Arduino utility for changing an XY-MD01 RS485 Modbus sensor address from ID `1` to ID `2`.
 
-This is safe to publish because it is a standalone hardware utility, not the full Laser+ HMI product.
+
 
 ## Hardware
 
